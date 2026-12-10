@@ -1,0 +1,741 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		042888A7960B62EA841B6780 /* ChatGPTCloneTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63C37F32CDEEB48E38BEF458 /* ChatGPTCloneTests.swift */; };
+		0E4AB81F7C025584C3DD2E24 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85EBCA835DBDF218C047BA15 /* RootView.swift */; };
+		108141ED03C913A2945F6868 /* PlusMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8055DA23CB03CB2C8A0C1D5 /* PlusMenu.swift */; };
+		1961267EA0A9CC269720C1DB /* RecordedDemoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63B2AF70F28D589D185A5EE /* RecordedDemoTests.swift */; };
+		3197FAAAECD4A5FA53D56BFA /* StreamAgentsVoice in Frameworks */ = {isa = PBXBuildFile; productRef = 364CC6FBF2E7E3A55A2173F4 /* StreamAgentsVoice */; };
+		38C8C699FB401BD67A6A4911 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 125CB0669E192603F4E124D2 /* SidebarView.swift */; };
+		41B48EF24537A0E5F17EB129 /* ChatGPTCloneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECA1E7F9B77400E104D350BA /* ChatGPTCloneApp.swift */; };
+		42513CB0F69A92A0C113EA27 /* VoiceScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76AC788946291FAA9AA41465 /* VoiceScreen.swift */; };
+		480F43E238627FEB8D9F0D78 /* MoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 492E9FE557A4C89D6709A4F7 /* MoreView.swift */; };
+		504952A7A74F8971C0D548A0 /* ScreenModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B3A52A0B967E00CD3905C53 /* ScreenModel.swift */; };
+		5E3DADD4843C1424AA03AB0A /* TabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 780C70C5E6A0C21EBBC6892E /* TabBar.swift */; };
+		74711E4BE721CD8BC3B31E55 /* DeviceTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37855337FFD45859A39AE622 /* DeviceTools.swift */; };
+		7584E065F77AC92AE1D597DD /* ConversationFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0402ED02B9695DEA9FB2BEEC /* ConversationFactory.swift */; };
+		80DCE1E25F4C72D7A01C4B43 /* PreviewMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DD8A1FF59735877FF6027A1 /* PreviewMode.swift */; };
+		8376741FAD4398CE9BA7C4B3 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E04AEA708D6B7AEDC8F26C0 /* CameraPicker.swift */; };
+		8834B09AAA0FD2D1FCB5D5EA /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93427617B2481005BF8BB726 /* Config.swift */; };
+		8973AFB8920BA37A1AEF8F69 /* TopBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C31FD364A2E2921D8CBCFDF /* TopBar.swift */; };
+		A56253554BFA5B9D16362488 /* ChatGPTCloneUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C0841D186786CAAE8F5706 /* ChatGPTCloneUITests.swift */; };
+		B22A2836DFE57E3D73E4700B /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6091041CBD96328117F52E /* HomeView.swift */; };
+		BB3CE93C562045B3F634C273 /* Assistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA4897CFF1EE7D9CAE16C82A /* Assistant.swift */; };
+		C0D1FB954C775400C98A76BC /* ChatScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAF4F2464A2D65592192E712 /* ChatScreen.swift */; };
+		CBA82B2C4A19B13D9BD98B90 /* CardDeck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BF27EDEB354B0FAE656D521 /* CardDeck.swift */; };
+		D6865F48CF6F9C3B7AD035F7 /* ChatComposerFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = B303BF137A75557289FCBA71 /* ChatComposerFactory.swift */; };
+		DA836BA8B35E05784E098020 /* HomeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C2F193E4DD1FEEBABBD8F15 /* HomeCard.swift */; };
+		DF2B591A883403B9938283AF /* TouchScript.m in Sources */ = {isa = PBXBuildFile; fileRef = C8C9E0EB646EEE0C007A17FD /* TouchScript.m */; };
+		E1B991C3495D6C11299E6032 /* ComposerInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE40465923958209DC55D4F3 /* ComposerInputView.swift */; };
+		E1F3140CC93F982393960B17 /* QuestionFlightLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE99F2A16DDC925049575D5A /* QuestionFlightLayer.swift */; };
+		E76CAE3FCBEDA33760FE37A2 /* Conversations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 362622C809C3A8D1F040430D /* Conversations.swift */; };
+		F4ED1992D41F4BBE1E3BB80B /* StreamAgentsUI in Frameworks */ = {isa = PBXBuildFile; productRef = FCA9E448DCA3FB11C631E3B4 /* StreamAgentsUI */; };
+		F8937B80261C5935B1090CBA /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F751E21C7171C097081A681B /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3A80DBC2453A5CC44FC33D41 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DDCE0C2B9E197AC59B4230FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE358F558C98491B9FEEFEE8;
+			remoteInfo = ChatGPTClone;
+		};
+		6D21F08ED4C1259D23B4FB32 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DDCE0C2B9E197AC59B4230FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE358F558C98491B9FEEFEE8;
+			remoteInfo = ChatGPTClone;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0402ED02B9695DEA9FB2BEEC /* ConversationFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationFactory.swift; sourceTree = "<group>"; };
+		0E04AEA708D6B7AEDC8F26C0 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		125CB0669E192603F4E124D2 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		1BF27EDEB354B0FAE656D521 /* CardDeck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardDeck.swift; sourceTree = "<group>"; };
+		362622C809C3A8D1F040430D /* Conversations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conversations.swift; sourceTree = "<group>"; };
+		37855337FFD45859A39AE622 /* DeviceTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceTools.swift; sourceTree = "<group>"; };
+		492E9FE557A4C89D6709A4F7 /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
+		4B3A52A0B967E00CD3905C53 /* ScreenModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenModel.swift; sourceTree = "<group>"; };
+		4C31FD364A2E2921D8CBCFDF /* TopBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopBar.swift; sourceTree = "<group>"; };
+		5D13B93145BB425BED999566 /* ChatGPTCloneTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ChatGPTCloneTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		63C37F32CDEEB48E38BEF458 /* ChatGPTCloneTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatGPTCloneTests.swift; sourceTree = "<group>"; };
+		656515AABE584B0094B281B2 /* ChatGPTCloneUITests-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ChatGPTCloneUITests-Bridging-Header.h"; sourceTree = "<group>"; };
+		76AC788946291FAA9AA41465 /* VoiceScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceScreen.swift; sourceTree = "<group>"; };
+		780C70C5E6A0C21EBBC6892E /* TabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBar.swift; sourceTree = "<group>"; };
+		7C2F193E4DD1FEEBABBD8F15 /* HomeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeCard.swift; sourceTree = "<group>"; };
+		85EBCA835DBDF218C047BA15 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		898C0765FB119F52E850146F /* ChatGPTCloneUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ChatGPTCloneUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8BADF9041C3B0243D7FC55EE /* ChatGPTClone.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ChatGPTClone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8DD8A1FF59735877FF6027A1 /* PreviewMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewMode.swift; sourceTree = "<group>"; };
+		93427617B2481005BF8BB726 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		B303BF137A75557289FCBA71 /* ChatComposerFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatComposerFactory.swift; sourceTree = "<group>"; };
+		B7C91928E7AF77EE0490E824 /* TouchScript.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TouchScript.h; sourceTree = "<group>"; };
+		C1C0841D186786CAAE8F5706 /* ChatGPTCloneUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatGPTCloneUITests.swift; sourceTree = "<group>"; };
+		C8C9E0EB646EEE0C007A17FD /* TouchScript.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TouchScript.m; sourceTree = "<group>"; };
+		CA4897CFF1EE7D9CAE16C82A /* Assistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Assistant.swift; sourceTree = "<group>"; };
+		CE99F2A16DDC925049575D5A /* QuestionFlightLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionFlightLayer.swift; sourceTree = "<group>"; };
+		D63B2AF70F28D589D185A5EE /* RecordedDemoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordedDemoTests.swift; sourceTree = "<group>"; };
+		ECA1E7F9B77400E104D350BA /* ChatGPTCloneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatGPTCloneApp.swift; sourceTree = "<group>"; };
+		EE40465923958209DC55D4F3 /* ComposerInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerInputView.swift; sourceTree = "<group>"; };
+		EE6091041CBD96328117F52E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F751E21C7171C097081A681B /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F8055DA23CB03CB2C8A0C1D5 /* PlusMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlusMenu.swift; sourceTree = "<group>"; };
+		FAF4F2464A2D65592192E712 /* ChatScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatScreen.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9C4B5577605ED1F598931887 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4ED1992D41F4BBE1E3BB80B /* StreamAgentsUI in Frameworks */,
+				3197FAAAECD4A5FA53D56BFA /* StreamAgentsVoice in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		174154DAA4D78D46D0507A41 /* ChatGPTCloneUITests */ = {
+			isa = PBXGroup;
+			children = (
+				656515AABE584B0094B281B2 /* ChatGPTCloneUITests-Bridging-Header.h */,
+				C1C0841D186786CAAE8F5706 /* ChatGPTCloneUITests.swift */,
+				D63B2AF70F28D589D185A5EE /* RecordedDemoTests.swift */,
+				B7C91928E7AF77EE0490E824 /* TouchScript.h */,
+				C8C9E0EB646EEE0C007A17FD /* TouchScript.m */,
+			);
+			path = ChatGPTCloneUITests;
+			sourceTree = "<group>";
+		};
+		31BFF3D0B620D3F8A890821F /* Agent */ = {
+			isa = PBXGroup;
+			children = (
+				CA4897CFF1EE7D9CAE16C82A /* Assistant.swift */,
+				93427617B2481005BF8BB726 /* Config.swift */,
+				37855337FFD45859A39AE622 /* DeviceTools.swift */,
+			);
+			path = Agent;
+			sourceTree = "<group>";
+		};
+		3D9065931FB840ECF0BFD9B5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				ECA1E7F9B77400E104D350BA /* ChatGPTCloneApp.swift */,
+				8DD8A1FF59735877FF6027A1 /* PreviewMode.swift */,
+				85EBCA835DBDF218C047BA15 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		405813C16B7E6D0727B71267 = {
+			isa = PBXGroup;
+			children = (
+				8DA8C81B3787478A6F1A4828 /* ChatGPTClone */,
+				A9D40A697264B0EBC039E61B /* ChatGPTCloneTests */,
+				174154DAA4D78D46D0507A41 /* ChatGPTCloneUITests */,
+				66BDFE84E5C6155187499DE4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5B9680F6B88BDA3EE491DE90 /* Sidebar */ = {
+			isa = PBXGroup;
+			children = (
+				362622C809C3A8D1F040430D /* Conversations.swift */,
+				125CB0669E192603F4E124D2 /* SidebarView.swift */,
+			);
+			path = Sidebar;
+			sourceTree = "<group>";
+		};
+		66BDFE84E5C6155187499DE4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8BADF9041C3B0243D7FC55EE /* ChatGPTClone.app */,
+				5D13B93145BB425BED999566 /* ChatGPTCloneTests.xctest */,
+				898C0765FB119F52E850146F /* ChatGPTCloneUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		704AF8328633CAD6F42661B0 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				FAF4F2464A2D65592192E712 /* ChatScreen.swift */,
+				0402ED02B9695DEA9FB2BEEC /* ConversationFactory.swift */,
+				CE99F2A16DDC925049575D5A /* QuestionFlightLayer.swift */,
+				4B3A52A0B967E00CD3905C53 /* ScreenModel.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		88269D65F1A768D5EF069258 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				1BF27EDEB354B0FAE656D521 /* CardDeck.swift */,
+				7C2F193E4DD1FEEBABBD8F15 /* HomeCard.swift */,
+				EE6091041CBD96328117F52E /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		8DA8C81B3787478A6F1A4828 /* ChatGPTClone */ = {
+			isa = PBXGroup;
+			children = (
+				31BFF3D0B620D3F8A890821F /* Agent */,
+				3D9065931FB840ECF0BFD9B5 /* App */,
+				704AF8328633CAD6F42661B0 /* Chat */,
+				960905307D67EEFCC692EB56 /* Chrome */,
+				F4210B7BF6380C7B1BE62E21 /* Composer */,
+				8FD19788EE5A678CA8976E35 /* Design */,
+				88269D65F1A768D5EF069258 /* Home */,
+				5B9680F6B88BDA3EE491DE90 /* Sidebar */,
+				9C1F41FA435C9FD326A27A9F /* Voice */,
+			);
+			path = ChatGPTClone;
+			sourceTree = "<group>";
+		};
+		8FD19788EE5A678CA8976E35 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				F751E21C7171C097081A681B /* Theme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		960905307D67EEFCC692EB56 /* Chrome */ = {
+			isa = PBXGroup;
+			children = (
+				492E9FE557A4C89D6709A4F7 /* MoreView.swift */,
+				780C70C5E6A0C21EBBC6892E /* TabBar.swift */,
+				4C31FD364A2E2921D8CBCFDF /* TopBar.swift */,
+			);
+			path = Chrome;
+			sourceTree = "<group>";
+		};
+		9C1F41FA435C9FD326A27A9F /* Voice */ = {
+			isa = PBXGroup;
+			children = (
+				76AC788946291FAA9AA41465 /* VoiceScreen.swift */,
+			);
+			path = Voice;
+			sourceTree = "<group>";
+		};
+		A9D40A697264B0EBC039E61B /* ChatGPTCloneTests */ = {
+			isa = PBXGroup;
+			children = (
+				63C37F32CDEEB48E38BEF458 /* ChatGPTCloneTests.swift */,
+			);
+			path = ChatGPTCloneTests;
+			sourceTree = "<group>";
+		};
+		F4210B7BF6380C7B1BE62E21 /* Composer */ = {
+			isa = PBXGroup;
+			children = (
+				0E04AEA708D6B7AEDC8F26C0 /* CameraPicker.swift */,
+				B303BF137A75557289FCBA71 /* ChatComposerFactory.swift */,
+				EE40465923958209DC55D4F3 /* ComposerInputView.swift */,
+				F8055DA23CB03CB2C8A0C1D5 /* PlusMenu.swift */,
+			);
+			path = Composer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6192FE49C954914E28E8AA81 /* ChatGPTCloneTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC56B1B223A8043975DD980E /* Build configuration list for PBXNativeTarget "ChatGPTCloneTests" */;
+			buildPhases = (
+				4F697085721E5360E699CF07 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF587233C5329150E7CA2C29 /* PBXTargetDependency */,
+			);
+			name = ChatGPTCloneTests;
+			packageProductDependencies = (
+			);
+			productName = ChatGPTCloneTests;
+			productReference = 5D13B93145BB425BED999566 /* ChatGPTCloneTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8560DC2D9FB61230228CD085 /* ChatGPTCloneUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C6B66746910C69A4B5A0B84 /* Build configuration list for PBXNativeTarget "ChatGPTCloneUITests" */;
+			buildPhases = (
+				50203C1D3BCE63594CA16E04 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C17DBF129D93E24059777FE5 /* PBXTargetDependency */,
+			);
+			name = ChatGPTCloneUITests;
+			packageProductDependencies = (
+			);
+			productName = ChatGPTCloneUITests;
+			productReference = 898C0765FB119F52E850146F /* ChatGPTCloneUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		CE358F558C98491B9FEEFEE8 /* ChatGPTClone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D85A1444908F737F85E81904 /* Build configuration list for PBXNativeTarget "ChatGPTClone" */;
+			buildPhases = (
+				16F5F418873600A318232154 /* Sources */,
+				9C4B5577605ED1F598931887 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChatGPTClone;
+			packageProductDependencies = (
+				FCA9E448DCA3FB11C631E3B4 /* StreamAgentsUI */,
+				364CC6FBF2E7E3A55A2173F4 /* StreamAgentsVoice */,
+			);
+			productName = ChatGPTClone;
+			productReference = 8BADF9041C3B0243D7FC55EE /* ChatGPTClone.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DDCE0C2B9E197AC59B4230FA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					6192FE49C954914E28E8AA81 = {
+						DevelopmentTeam = EHV7XZLAHA;
+						ProvisioningStyle = Automatic;
+					};
+					8560DC2D9FB61230228CD085 = {
+						DevelopmentTeam = EHV7XZLAHA;
+						ProvisioningStyle = Automatic;
+						TestTargetID = CE358F558C98491B9FEEFEE8;
+					};
+					CE358F558C98491B9FEEFEE8 = {
+						DevelopmentTeam = EHV7XZLAHA;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9ECCB392936A2753064A2F02 /* Build configuration list for PBXProject "ChatGPTClone" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 405813C16B7E6D0727B71267;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AE3682C7BE99F21F0C90B2B2 /* XCRemoteSwiftPackageReference "stream-agents-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 66BDFE84E5C6155187499DE4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CE358F558C98491B9FEEFEE8 /* ChatGPTClone */,
+				6192FE49C954914E28E8AA81 /* ChatGPTCloneTests */,
+				8560DC2D9FB61230228CD085 /* ChatGPTCloneUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		16F5F418873600A318232154 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB3CE93C562045B3F634C273 /* Assistant.swift in Sources */,
+				8376741FAD4398CE9BA7C4B3 /* CameraPicker.swift in Sources */,
+				CBA82B2C4A19B13D9BD98B90 /* CardDeck.swift in Sources */,
+				D6865F48CF6F9C3B7AD035F7 /* ChatComposerFactory.swift in Sources */,
+				41B48EF24537A0E5F17EB129 /* ChatGPTCloneApp.swift in Sources */,
+				C0D1FB954C775400C98A76BC /* ChatScreen.swift in Sources */,
+				E1B991C3495D6C11299E6032 /* ComposerInputView.swift in Sources */,
+				8834B09AAA0FD2D1FCB5D5EA /* Config.swift in Sources */,
+				7584E065F77AC92AE1D597DD /* ConversationFactory.swift in Sources */,
+				E76CAE3FCBEDA33760FE37A2 /* Conversations.swift in Sources */,
+				74711E4BE721CD8BC3B31E55 /* DeviceTools.swift in Sources */,
+				DA836BA8B35E05784E098020 /* HomeCard.swift in Sources */,
+				B22A2836DFE57E3D73E4700B /* HomeView.swift in Sources */,
+				480F43E238627FEB8D9F0D78 /* MoreView.swift in Sources */,
+				108141ED03C913A2945F6868 /* PlusMenu.swift in Sources */,
+				80DCE1E25F4C72D7A01C4B43 /* PreviewMode.swift in Sources */,
+				E1F3140CC93F982393960B17 /* QuestionFlightLayer.swift in Sources */,
+				0E4AB81F7C025584C3DD2E24 /* RootView.swift in Sources */,
+				504952A7A74F8971C0D548A0 /* ScreenModel.swift in Sources */,
+				38C8C699FB401BD67A6A4911 /* SidebarView.swift in Sources */,
+				5E3DADD4843C1424AA03AB0A /* TabBar.swift in Sources */,
+				F8937B80261C5935B1090CBA /* Theme.swift in Sources */,
+				8973AFB8920BA37A1AEF8F69 /* TopBar.swift in Sources */,
+				42513CB0F69A92A0C113EA27 /* VoiceScreen.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F697085721E5360E699CF07 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				042888A7960B62EA841B6780 /* ChatGPTCloneTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		50203C1D3BCE63594CA16E04 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A56253554BFA5B9D16362488 /* ChatGPTCloneUITests.swift in Sources */,
+				1961267EA0A9CC269720C1DB /* RecordedDemoTests.swift in Sources */,
+				DF2B591A883403B9938283AF /* TouchScript.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AF587233C5329150E7CA2C29 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE358F558C98491B9FEEFEE8 /* ChatGPTClone */;
+			targetProxy = 6D21F08ED4C1259D23B4FB32 /* PBXContainerItemProxy */;
+		};
+		C17DBF129D93E24059777FE5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE358F558C98491B9FEEFEE8 /* ChatGPTClone */;
+			targetProxy = 3A80DBC2453A5CC44FC33D41 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		042B7715CAE8B7B0E3AFC1C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.getstream.ChatGPTCloneTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChatGPTClone.app/ChatGPTClone";
+			};
+			name = Debug;
+		};
+		42DFEEB3FC5E4CAA3C699DDE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "ChatGPT Clone";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "So the assistant can tell you what is on your calendar.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Send a photo to the assistant.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "So the assistant can answer questions about where you are.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Talk to the assistant and dictate messages.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Send a photo to the assistant.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Dictate a message.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.getstream.chatgptclone;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		53D980810935A235635A2227 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.getstream.ChatGPTCloneUITests;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "ChatGPTCloneUITests/ChatGPTCloneUITests-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ChatGPTClone;
+			};
+			name = Debug;
+		};
+		989C50FD72DA42F0A8F1BD5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "ChatGPT Clone";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "So the assistant can tell you what is on your calendar.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Send a photo to the assistant.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "So the assistant can answer questions about where you are.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Talk to the assistant and dictate messages.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Send a photo to the assistant.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Dictate a message.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.getstream.chatgptclone;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9F87D38DF178534A56CA2C8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.getstream.ChatGPTCloneTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChatGPTClone.app/ChatGPTClone";
+			};
+			name = Release;
+		};
+		DC2D90A79623C4DB12DC45C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = EHV7XZLAHA;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		ED04FF87AC58E9C6A4339C30 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = EHV7XZLAHA;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F331E1450B79EA1C42C9F25E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.getstream.ChatGPTCloneUITests;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "ChatGPTCloneUITests/ChatGPTCloneUITests-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ChatGPTClone;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7C6B66746910C69A4B5A0B84 /* Build configuration list for PBXNativeTarget "ChatGPTCloneUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				53D980810935A235635A2227 /* Debug */,
+				F331E1450B79EA1C42C9F25E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9ECCB392936A2753064A2F02 /* Build configuration list for PBXProject "ChatGPTClone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED04FF87AC58E9C6A4339C30 /* Debug */,
+				DC2D90A79623C4DB12DC45C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D85A1444908F737F85E81904 /* Build configuration list for PBXNativeTarget "ChatGPTClone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				989C50FD72DA42F0A8F1BD5A /* Debug */,
+				42DFEEB3FC5E4CAA3C699DDE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EC56B1B223A8043975DD980E /* Build configuration list for PBXNativeTarget "ChatGPTCloneTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				042B7715CAE8B7B0E3AFC1C1 /* Debug */,
+				9F87D38DF178534A56CA2C8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AE3682C7BE99F21F0C90B2B2 /* XCRemoteSwiftPackageReference "stream-agents-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/GetStream/stream-agents-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		364CC6FBF2E7E3A55A2173F4 /* StreamAgentsVoice */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AE3682C7BE99F21F0C90B2B2 /* XCRemoteSwiftPackageReference "stream-agents-swift" */;
+			productName = StreamAgentsVoice;
+		};
+		FCA9E448DCA3FB11C631E3B4 /* StreamAgentsUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AE3682C7BE99F21F0C90B2B2 /* XCRemoteSwiftPackageReference "stream-agents-swift" */;
+			productName = StreamAgentsUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DDCE0C2B9E197AC59B4230FA /* Project object */;
+}

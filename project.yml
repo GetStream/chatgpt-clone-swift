@@ -1,0 +1,70 @@
+name: ChatGPTClone
+options:
+  bundleIdPrefix: io.getstream
+  deploymentTarget:
+    iOS: "26.0"
+packages:
+  StreamAgents:
+    url: https://github.com/GetStream/stream-agents-swift.git
+    from: 0.9.0
+settings:
+  base:
+    # Signs for a device with the team's development certificate.
+    DEVELOPMENT_TEAM: EHV7XZLAHA
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY: YES
+targets:
+  ChatGPTClone:
+    type: application
+    platform: iOS
+    sources: [ChatGPTClone]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.getstream.chatgptclone
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: ChatGPT Clone
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: Talk to the assistant and dictate messages.
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: Dictate a message.
+        INFOPLIST_KEY_NSCameraUsageDescription: Send a photo to the assistant.
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: Send a photo to the assistant.
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: So the assistant can answer questions about where you are.
+        INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription: So the assistant can tell you what is on your calendar.
+        TARGETED_DEVICE_FAMILY: "1"
+    dependencies:
+      - package: StreamAgents
+        product: StreamAgentsUI
+      - package: StreamAgents
+        product: StreamAgentsVoice
+  ChatGPTCloneTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [ChatGPTCloneTests]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: ChatGPTClone
+  ChatGPTCloneUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [ChatGPTCloneUITests]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        # `TouchScript`, in Objective-C, plays touches at set moments for `RecordedDemoTests`.
+        SWIFT_OBJC_BRIDGING_HEADER: ChatGPTCloneUITests/ChatGPTCloneUITests-Bridging-Header.h
+    dependencies:
+      - target: ChatGPTClone
+schemes:
+  ChatGPTClone:
+    build:
+      targets:
+        ChatGPTClone: all
+    test:
+      targets: [ChatGPTCloneTests, ChatGPTCloneUITests]
