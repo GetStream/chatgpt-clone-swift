@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://getstream.io/agents/"><img src="https://img.shields.io/badge/Built%20with-Stream%20Agents-005FFF" alt="Built with Stream Agents" /></a>
   <img src="https://img.shields.io/badge/iOS-26%2B-lightblue" alt="iOS 26+" />
-  <img src="https://img.shields.io/badge/SwiftUI-Swift%206-orange" alt="SwiftUI, Swift 6" />
+  <img src="https://img.shields.io/badge/SwiftUI-orange" alt="SwiftUI" />
 </p>
 
 A ChatGPT-style iOS app in SwiftUI, modelled on ChatGPT's current design, with the card deck,
@@ -43,7 +43,7 @@ grows and the others slide out from under it. Pull the open deck down from its t
 ## Quick links
 
 - [Stream Agents](https://getstream.io/agents/): build chat, voice and vision agents into your
-  app, with the hosted router, models and calls included
+  app, running on Stream's hosted router
 - [Stream Agents Swift SDK](https://github.com/GetStream/stream-agents-swift): the drop-in
   SwiftUI views and the state this app is built on
 - Quickstarts: build an agent and connect an iOS app to it, with the backend in
