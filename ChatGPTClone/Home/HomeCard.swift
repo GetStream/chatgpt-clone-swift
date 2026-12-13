@@ -7,7 +7,7 @@ enum HomeCard {
     static let all: [SuggestionCard] = [
         SuggestionCard(
             id: "day",
-            emoji: "📅",
+            icon: "calendar",
             title: "Plan for what's ahead of you today",
             body: "Your calendar is right here on the phone. I can go through today's events and flag anything that needs prep before it starts, from back-to-back meetings and the time to get between them to who you're meeting and what to read first. Spend less time checking the schedule and more time ready for it.",
             highlight: "today's events",
@@ -16,7 +16,7 @@ enum HomeCard {
         ),
         SuggestionCard(
             id: "weather",
-            emoji: "🌤️",
+            icon: "cloud.sun",
             title: "Dress for the weather wherever you're headed",
             body: "Heading out later? I can check where you are and tell you what to expect for the rest of the day, hour by hour, and whether you'll want a jacket.",
             highlight: "where you are",
@@ -25,7 +25,7 @@ enum HomeCard {
         ),
         SuggestionCard(
             id: "tickets",
-            emoji: "🎯",
+            icon: "checklist",
             title: "Your most important tickets in Linear this week",
             body: "Connect Linear and I'll sort what's assigned to you by priority, due date and what changed last, so you know where to start. I'll also point out anything blocked or waiting on your review.",
             highlight: "Connect Linear",
@@ -34,7 +34,7 @@ enum HomeCard {
         ),
         SuggestionCard(
             id: "inbox",
-            emoji: "📬",
+            icon: "envelope",
             title: "Catch up on the emails waiting on you",
             body: "I can skim your Gmail for the threads that are waiting on you and draft replies for you to look over before anything is sent. Newsletters and notifications stay out of the way.",
             highlight: "waiting on you",
