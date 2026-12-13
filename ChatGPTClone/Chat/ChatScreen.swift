@@ -146,12 +146,9 @@ struct ChatScreen: View {
                         .transition(.blurFade(radius: 12, scale: 1.02))
                 } else {
                     HomeView(
-                        cards: HomeCard.all,
-                        deck: model.deck,
+                        isDeckExpanded: $model.isDeckExpanded,
                         isComposing: isComposing,
                         hasDraft: !composer.text.isEmpty,
-                        onExpand: { byHand in model.setDeckExpanded(true, byHand: byHand) },
-                        onCollapse: { byHand in model.setDeckExpanded(false, byHand: byHand) },
                         onAsk: { card in ask(card.prompt) }
                     )
                     .transition(.blurFade(radius: 12, scale: 0.97))
@@ -310,7 +307,7 @@ struct ChatScreen: View {
     /// Asks the agent from a card, a prompt tile or a plugin: the conversation takes the screen.
     private func ask(_ prompt: String) {
         tab = .home
-        model.setDeckExpanded(false)
+        model.isDeckExpanded = false
         state.createResponse(prompt, reasoningEffort: composer.selectedChatOption?.reasoningEffort)
     }
 

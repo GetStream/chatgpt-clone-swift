@@ -28,7 +28,6 @@
 		B22A2836DFE57E3D73E4700B /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6091041CBD96328117F52E /* HomeView.swift */; };
 		BB3CE93C562045B3F634C273 /* Assistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA4897CFF1EE7D9CAE16C82A /* Assistant.swift */; };
 		C0D1FB954C775400C98A76BC /* ChatScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAF4F2464A2D65592192E712 /* ChatScreen.swift */; };
-		CBA82B2C4A19B13D9BD98B90 /* CardDeck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BF27EDEB354B0FAE656D521 /* CardDeck.swift */; };
 		D6865F48CF6F9C3B7AD035F7 /* ChatComposerFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = B303BF137A75557289FCBA71 /* ChatComposerFactory.swift */; };
 		DA836BA8B35E05784E098020 /* HomeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C2F193E4DD1FEEBABBD8F15 /* HomeCard.swift */; };
 		DF2B591A883403B9938283AF /* TouchScript.m in Sources */ = {isa = PBXBuildFile; fileRef = C8C9E0EB646EEE0C007A17FD /* TouchScript.m */; };
@@ -60,7 +59,6 @@
 		0402ED02B9695DEA9FB2BEEC /* ConversationFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationFactory.swift; sourceTree = "<group>"; };
 		0E04AEA708D6B7AEDC8F26C0 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
 		125CB0669E192603F4E124D2 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
-		1BF27EDEB354B0FAE656D521 /* CardDeck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardDeck.swift; sourceTree = "<group>"; };
 		362622C809C3A8D1F040430D /* Conversations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conversations.swift; sourceTree = "<group>"; };
 		37855337FFD45859A39AE622 /* DeviceTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceTools.swift; sourceTree = "<group>"; };
 		492E9FE557A4C89D6709A4F7 /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
@@ -180,7 +178,6 @@
 		88269D65F1A768D5EF069258 /* Home */ = {
 			isa = PBXGroup;
 			children = (
-				1BF27EDEB354B0FAE656D521 /* CardDeck.swift */,
 				7C2F193E4DD1FEEBABBD8F15 /* HomeCard.swift */,
 				EE6091041CBD96328117F52E /* HomeView.swift */,
 			);
@@ -362,7 +359,6 @@
 			files = (
 				BB3CE93C562045B3F634C273 /* Assistant.swift in Sources */,
 				8376741FAD4398CE9BA7C4B3 /* CameraPicker.swift in Sources */,
-				CBA82B2C4A19B13D9BD98B90 /* CardDeck.swift in Sources */,
 				D6865F48CF6F9C3B7AD035F7 /* ChatComposerFactory.swift in Sources */,
 				41B48EF24537A0E5F17EB129 /* ChatGPTCloneApp.swift in Sources */,
 				C0D1FB954C775400C98A76BC /* ChatScreen.swift in Sources */,
@@ -718,9 +714,12 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/GetStream/stream-agents-swift.git";
 			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.9.0;
+				branch = "suggestion-card-deck";
+				kind = branch;
 			};
+			traits = (
+				Voice,
+			);
 		};
 /* End XCRemoteSwiftPackageReference section */
 

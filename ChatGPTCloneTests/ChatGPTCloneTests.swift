@@ -6,9 +6,10 @@ import XCTest
 final class ChatGPTCloneTests: XCTestCase {
     /// A card underlines its highlight in its body; one missing from the body loses the dotted
     /// underline without a sound.
-    func testEachCardHighlightsWordsOfItsBody() {
+    func testEachCardHighlightsWordsOfItsBody() throws {
         for card in HomeCard.all {
-            XCTAssertNotNil(card.body.range(of: card.highlight), "\(card.id): \"\(card.highlight)\" is not in its body")
+            let highlight = try XCTUnwrap(card.highlight, "\(card.id) underlines nothing")
+            XCTAssertNotNil(card.body.range(of: highlight), "\(card.id): \"\(highlight)\" is not in its body")
             XCTAssertFalse(card.prompt.isEmpty, "\(card.id) asks nothing")
         }
         XCTAssertEqual(Set(HomeCard.all.map(\.id)).count, HomeCard.all.count, "card ids repeat")

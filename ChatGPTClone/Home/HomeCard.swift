@@ -1,20 +1,11 @@
-import Foundation
+import StreamAgentsUI
 
-/// A suggestion on the home screen. Tapping its button asks the agent `prompt`.
-struct HomeCard: Identifiable, Equatable {
-    let id: String
-    let emoji: String
-    let title: String
-    /// The body, with `highlight` underlined with dots where it appears.
-    let body: String
-    let highlight: String
-    let actionTitle: String
-    let prompt: String
-
+/// The suggestions on the home screen. Tapping a card's button asks the agent its `prompt`.
+enum HomeCard {
     /// What the agent behind this app can do on its own: the phone's calendar, time and place,
     /// and the person's Linear and Gmail once connected.
-    static let all: [HomeCard] = [
-        HomeCard(
+    static let all: [SuggestionCard] = [
+        SuggestionCard(
             id: "day",
             emoji: "📅",
             title: "Plan for what's ahead of you today",
@@ -23,7 +14,7 @@ struct HomeCard: Identifiable, Equatable {
             actionTitle: "Review my day",
             prompt: "What's on my calendar today? Flag anything I should prepare for."
         ),
-        HomeCard(
+        SuggestionCard(
             id: "weather",
             emoji: "🌤️",
             title: "Dress for the weather wherever you're headed",
@@ -32,7 +23,7 @@ struct HomeCard: Identifiable, Equatable {
             actionTitle: "Check the weather",
             prompt: "What's the weather like where I am for the rest of today?"
         ),
-        HomeCard(
+        SuggestionCard(
             id: "tickets",
             emoji: "🎯",
             title: "Your most important tickets in Linear this week",
@@ -41,7 +32,7 @@ struct HomeCard: Identifiable, Equatable {
             actionTitle: "Show my tickets",
             prompt: "What are my most important Linear tickets?"
         ),
-        HomeCard(
+        SuggestionCard(
             id: "inbox",
             emoji: "📬",
             title: "Catch up on the emails waiting on you",

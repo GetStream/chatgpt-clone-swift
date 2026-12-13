@@ -6,7 +6,10 @@ options:
 packages:
   StreamAgents:
     url: https://github.com/GetStream/stream-agents-swift.git
-    from: 0.9.0
+    # SuggestionCardDeck is in GetStream/stream-agents-swift#10: back to a version once it ships.
+    branch: suggestion-card-deck
+    # StreamAgentsVoice builds only with the package's Voice trait.
+    traits: [Voice]
 settings:
   base:
     # Signs for a device with the team's development certificate.

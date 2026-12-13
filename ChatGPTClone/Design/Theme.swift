@@ -9,7 +9,8 @@ enum Theme {
 
     static let background = Color(UIColor { $0.userInterfaceStyle == .dark ? .init(white: 0.08, alpha: 1) : .init(white: 0.985, alpha: 1) })
     static let card = Color(UIColor { $0.userInterfaceStyle == .dark ? .init(white: 0.14, alpha: 1) : .white })
-    /// A card's 1 pt edge, which shows where a card lies over the one under it.
+    /// A card's 1 pt edge, which shows where a card lies over the one under it. The deck's
+    /// cards take it, and the rest of their look, from `applyAgentsAppearance()`.
     static let cardBorder = Color(UIColor { $0.userInterfaceStyle == .dark ? .init(white: 1, alpha: 0.1) : .init(white: 0, alpha: 0.11) })
     static let pill = Color(UIColor { $0.userInterfaceStyle == .dark ? .init(white: 1, alpha: 0.12) : .init(white: 0, alpha: 0.07) })
     static let iconCircle = Color(UIColor { $0.userInterfaceStyle == .dark ? .init(white: 1, alpha: 0.1) : .init(white: 0, alpha: 0.05) })
@@ -39,21 +40,8 @@ enum Theme {
 
     // MARK: Motion
 
-    /// The deck opening, and the home screen moving up with it: a little slower than the fold,
-    /// as measured against the recording.
-    static let deckOpenSpring = Animation.spring(response: 0.5, dampingFraction: 0.84)
     /// The whole home moving between centred and top: softer, so it lands after the cards.
     static let homeSpring = Animation.spring(response: 0.44, dampingFraction: 0.88)
-    /// The stack settling back in the middle as the deck closes: slower than the cards fold,
-    /// about a second in the recording, with no bounce.
-    static let homeSettleSpring = Animation.spring(response: 0.7, dampingFraction: 1)
-    /// The deck let go by hand: it opens as a tap opens it, and closes as the home screen
-    /// settles, each from the speed the finger had.
-    static let deckOpenByHand = Spring(response: 0.5, dampingRatio: 0.84)
-    static let deckCloseByHand = Spring(response: 0.7, dampingRatio: 1)
-    /// The deck let go past fully open or fully closed: it springs straight back, quicker than
-    /// it settles, as the reference's does.
-    static let deckOvershootReturn = Spring(response: 0.4, dampingRatio: 1)
     /// The glass menu growing out of "+" and folding back into it, fitted to the reference
     /// frame by frame: opening runs about 1% past the panel and settles, closing does not.
     static let menuOpen = Animation.spring(response: 0.28, dampingFraction: 0.78)
@@ -84,10 +72,25 @@ enum Theme {
         colors.reasoningShimmer = .label
         colors.toolCallAccent = .label
         colors.conversationScrollButtonBackground = .systemBackground
+        // The home deck's cards, as measured on the reference.
+        colors.suggestionCardBackground = UIColor(card)
+        colors.suggestionCardBorder = UIColor(cardBorder)
+        colors.suggestionCardTitle = .label
+        colors.suggestionCardText = .label
+        colors.suggestionCardPreviewText = UIColor(secondaryText)
+        colors.suggestionCardHighlight = UIColor(secondaryText)
+        colors.suggestionCardActionText = .label
+        colors.suggestionCardActionBorder = UIColor { $0.userInterfaceStyle == .dark ? .init(white: 1, alpha: 0.14) : .init(white: 0, alpha: 0.154) }
+        colors.suggestionCardActionPressedBackground = UIColor(pill)
         let fonts = AIAppearance.shared.fonts
         fonts.userMessage = .system(size: 17)
         fonts.composerInput = .system(size: 17)
         fonts.messageAction = .system(size: 15)
+        fonts.suggestionCardTitle = .system(size: 17, weight: .semibold)
+        fonts.suggestionCardText = .system(size: 17)
+        fonts.suggestionCardAction = .system(size: 16, weight: .medium)
+        fonts.suggestionCardPreviewTitle = .system(size: 16, weight: .semibold)
+        fonts.suggestionCardPreviewText = .system(size: 16)
         reasoningHeader = (colors.reasoningTitle, colors.reasoningShimmer)
     }
 
