@@ -231,7 +231,7 @@ final class RecordedDemoTests: XCTestCase {
     }
 
     /// How far a finger goes past the stack to move the deck `distance` against the app's
-    /// resistance: the inverse of `HomeView`'s `resisted`.
+    /// resistance: the inverse of `resisted` in the SDK's `SuggestionCardDeck`.
     private static func unresisted(_ distance: CGFloat, limit: CGFloat) -> CGFloat {
         limit * distance / (limit - distance)
     }

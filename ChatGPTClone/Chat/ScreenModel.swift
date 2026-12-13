@@ -60,9 +60,9 @@ enum ReplyPace {
 @MainActor
 @Observable
 final class ScreenModel {
-    /// How the home deck rests: folded into a stack, or open as a list.
-    private(set) var deck: DeckForm = .stack
-    var isDeckExpanded: Bool { deck == .list }
+    /// Whether the home deck is open as a list rather than folded into a stack. The SDK's
+    /// `SuggestionCardDeck` animates it, by a tap or by hand.
+    var isDeckExpanded = false
     var isPlusMenuOpen = false
     var isCameraShown = false
     var isFileImporterShown = false
@@ -94,20 +94,6 @@ final class ScreenModel {
                 guard !Task.isCancelled else { return }
                 self?.replyPace = pace
             }
-        }
-    }
-
-    /// Opens or closes the deck. A tap animates it here; by hand, the home screen has already
-    /// moved the cards with the finger and settles them itself, and this only says where the
-    /// deck is now.
-    func setDeckExpanded(_ expanded: Bool, byHand: Bool = false) {
-        guard expanded != isDeckExpanded else { return }
-        let form: DeckForm = expanded ? .list : .stack
-        if byHand {
-            deck = form
-        } else {
-            // Closing folds the deck back as a finger would, settling the stack in the middle.
-            withAnimation(expanded ? Theme.deckOpenSpring : Theme.homeSettleSpring) { deck = form }
         }
     }
 
